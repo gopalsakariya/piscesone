@@ -292,3 +292,14 @@ details p { margin: 10px 0 0; color: var(--muted); font-size: 0.94rem; }
   border-bottom: 1px solid var(--border);
   padding-bottom: 40px;
 }
+
+main {
+  padding-top: 64px;
+}
+
+section,
+h1,
+h2,
+h3 {
+  scroll-margin-top: 88px;
+}
