@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Contact — Pisces One</title>
+  <meta name="description" content="Get support, licensing details, and answers to common questions about Pisces One ERP." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" alt="Pisces One logo" />
+        <span>Pisces One</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section>
+        <span class="eyebrow">Help &amp; Contact</span>
+        <h1>Support</h1>
+        <p class="lead">Need help with installation, licensing, backups, or office LAN setup? Reach out directly by email.</p>
+      </section>
+
+      <section>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Email Support &amp; Licensing</h3>
+            <p class="muted">For technical support, onboarding, or commercial licensing inquiries:</p>
+            <p><a href="mailto:support@piscesone.com"><strong>support@piscesone.com</strong></a></p>
+            <p class="small">Include a brief description of your issue and, if reporting an error, the log file from <strong>File &rarr; Open Server Log</strong>.</p>
+          </div>
+          <div class="card">
+            <h3>Publisher Details</h3>
+            <p class="muted"><strong>Product:</strong> Pisces One</p>
+            <p class="muted"><strong>Publisher:</strong> The Gopal Sakariya</p>
+            <p class="muted"><strong>Website:</strong> <a href="https://piscesone.com">piscesone.com</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+          <summary>Where is my company data stored?</summary>
+          <p>By default, Pisces One stores your database, encryption keys, and exports in <code>C:\Users\&lt;Username&gt;\Pisces One Data</code>. You can open it anytime from <strong>File &rarr; Open Data Folder</strong>, or move it to another drive (such as <code>D:\Pisces One Data</code>) using <strong>File &rarr; Change Data Folder&hellip;</strong>.</p>
+        </details>
+
+        <details>
+          <summary>Does uninstalling or updating delete my accounting data?</summary>
+          <p>No. Your data is stored separately outside the Windows program installation folder so updates and reinstalls leave your companies intact. Still, always keep an external backup before formatting or changing PCs.</p>
+        </details>
+
+        <details>
+          <summary>How do backups work?</summary>
+          <p>Pisces One automatically creates a clean daily snapshot (database + <code>.env</code> key) in your auto-backup folder whenever you close the app, keeping the 7 most recent days. You can also run <strong>File &rarr; Backup Now (Full Snapshot)&hellip;</strong> or export an encrypted <code>.pisces.enc</code> company backup inside the app. Keep a copy of your <code>.env</code> file safe—it is required to decrypt <code>.pisces.enc</code> backups on a new PC.</p>
+        </details>
+
+        <details>
+          <summary>Can I put the live data folder inside OneDrive or Google Drive?</summary>
+          <p>No. Live database files inside <code>pgdata</code> should stay on a normal local drive because cloud sync tools can lock active files and cause corruption. Instead, keep the live data folder local and point <strong>File &rarr; Set Auto-Backup Folder&hellip;</strong> to your OneDrive or Google Drive folder.</p>
+        </details>
+
+        <details>
+          <summary>Can multiple PCs in my office use Pisces One together?</summary>
+          <p>Yes. On the main PC running Pisces One, enable <strong>File &rarr; Allow Office LAN Access</strong> and restart the server when prompted. Allow Pisces One through Windows Firewall for your private network, then click <strong>File &rarr; Copy LAN Address</strong> and open that link in a browser on other office PCs on the same Wi-Fi/LAN.</p>
+        </details>
+
+        <details>
+          <summary>How do I move Pisces One to a new computer?</summary>
+          <p>Use <strong>File &rarr; Backup Now (Full Snapshot)&hellip;</strong> on the old PC and copy the saved snapshot folder (containing <code>pgdata</code> and <code>.env</code>) to a USB drive. Install Pisces One on the new PC, close it, paste <code>pgdata</code> and <code>.env</code> into your new <code>Pisces One Data</code> folder, and reopen the app.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Pisces One &middot; Published by The Gopal Sakariya</span>
+      <div class="footer-links">
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
