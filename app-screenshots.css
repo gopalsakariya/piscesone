@@ -1,0 +1,7 @@
+/* Real Pisces One 2.0.0 screenshots — only the feature directory. */
+.erp-screen-preview{display:block;color:var(--blue);border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#eff4fa;margin:4px 0 12px}
+.erp-screen-preview img{width:100%;height:auto;aspect-ratio:8/5;display:block;background:#132238;object-fit:contain}
+.erp-screen-preview>span{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 12px;font-size:.79rem;font-weight:650;line-height:1.45;color:#185caa}
+.erp-screen-preview:hover{border-color:#85b0e3;text-decoration:none}
+.erp-screen-preview:focus-visible{outline:3px solid #0863d5;outline-offset:3px}
+@media print{.erp-screen-preview img{max-height:180px;object-fit:contain}.erp-screen-preview>span{display:none}}

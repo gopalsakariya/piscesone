@@ -1,0 +1,26 @@
+/* Pisces One 2.0.0 workflow imagery — dedicated layer over existing site styles. */
+.visual-note{font-size:.91rem;color:var(--sub);max-width:780px;margin:0 0 18px}
+.feature-visual{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(20px,3.2vw,42px);align-items:center;background:var(--wash);border:1px solid var(--line);border-radius:20px;padding:clamp(15px,2.3vw,28px);margin:0 0 24px}
+.workflow-image,.topic-workflow-image{margin:0;min-width:0}
+.workflow-photo,.module-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.workflow-photo{border-radius:13px;background:#dfe8f2}
+.workflow-image figcaption,.topic-workflow-image figcaption{font-size:.75rem;color:var(--sub);margin-top:7px}
+.feature-visual-copy{min-width:0}
+.feature-visual-copy h3{font-size:clamp(1.3rem,2.2vw,1.72rem);line-height:1.25;margin:0 0 10px}
+.feature-visual-copy p{margin:0 0 15px;line-height:1.65}
+.visual-steps{list-style:none;display:grid;gap:9px;margin:0;padding:0;counter-reset:visual-step}
+.visual-steps li{display:grid;grid-template-columns:28px minmax(0,1fr);align-items:start;column-gap:10px;counter-increment:visual-step}
+.visual-steps li:before{content:counter(visual-step);display:grid;place-items:center;color:#0956a7;background:#deebfb;border:1px solid #c6d9ef;border-radius:8px;width:28px;height:28px;grid-row:span 2;font-weight:700;font-size:.84rem}
+.visual-steps strong{font-size:.94rem;color:var(--ink);line-height:1.35}
+.visual-steps span{font-size:.85rem;color:var(--sub);line-height:1.5}
+.visual-module-card.module-card{padding:0;gap:0;overflow:hidden}
+.visual-module-card .module-photo{border-bottom:1px solid var(--line);background:#dfe8f2}
+.visual-module-content{display:flex;flex:1;flex-direction:column;gap:10px;padding:22px 24px 25px;min-width:0}
+.visual-module-content h3{margin-top:0}
+.topic-workflow-image{max-width:620px;margin-bottom:20px}
+.topic-visual-split{align-items:start}
+@media(max-width:860px){.feature-visual{grid-template-columns:minmax(0,1fr);gap:15px}.feature-visual .workflow-image{max-width:720px}.visual-module-content{padding:18px 20px}}
+@media(max-width:480px){.feature-visual{padding:13px;border-radius:15px}.workflow-photo{border-radius:9px}.visual-module-content{padding:17px}.topic-workflow-image{margin-bottom:16px}}
+/* Narrow searches prioritize matching screen cards rather than overview imagery. */
+.wrap:has(>#clear-search:not([hidden])) .feature-visual,.wrap:has(.feature-tools #clear-search:not([hidden])) .feature-visual{display:none}
+@media print{.workflow-photo,.module-photo{max-height:200px;object-fit:contain}.feature-visual{break-inside:avoid}.visual-module-card{break-inside:avoid}}
